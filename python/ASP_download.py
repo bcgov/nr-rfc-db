@@ -224,7 +224,7 @@ if __name__ == "__main__":
     #base_url = "http://localhost:3000"
     #base_url = "https://rfc-database.apps.silver.devops.gov.bc.ca"
     base_url = "https://rfc-db-dev.apps.silver.devops.gov.bc.ca"
-    table_name = "measurements"
+    table_name = "wx_raw_asp"
     url = f"{base_url}/{table_name}"
     schema = "asp"
 
